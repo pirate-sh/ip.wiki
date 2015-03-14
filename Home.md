@@ -9,8 +9,8 @@
 * always virtually over [chat](http://chat.media.mit.edu/?channels=treehouse,pirate.sh/ip)
 * 3/14/15
  * ~ 2pi - pi^2 [Artisian's Asylum](http://artisansasylum.com/)
- * 11:00 - ? [MediaLab]()
- * ? - ? [Cambridge Innovation Center]()
+ * 11:00 - ? [MediaLab](http://www.media.mit.edu/)
+ * ? - ? [Cambridge Innovation Center](http://cic.us/)
 * 3/15/15
 * 3/16/15
 * 3/17/15
