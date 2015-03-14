@@ -12,7 +12,7 @@ http://www.raspberrypi.org/jam/add/
 http://pirate.sh/ip pirateship
 
 
-virtually (chat)
+virtually over [chat](http://chat.media.mit.edu/?channels=treehouse,pirateship)
 3/14/15
 starttime http://www.wolframalpha.com/input/?i=pi+hours
 duration http://www.wolframalpha.com/input/?i=pi+days
