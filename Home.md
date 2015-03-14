@@ -1,19 +1,30 @@
-Pi rate days in Boston Area
+# [raspberry pi](https://raspberrypi.org/jam)[rate.sh/ip](http://pirate.sh/ip) jam days in Boston area
 
+## when? 3/14/15 - 3/17/15
+* **start:** pi day (3/14/15) @ [pi am](http://www.wolframalpha.com/input/?i=pi+hours) (3:08:29) EDT
+* **duration** [pi days](http://www.wolframalpha.com/input/?i=pi+days) (3 days 3 hours 23 minutes and 53.61 seconds)
+* **end** [pi day + pi hours + pi days](http://www.wolframalpha.com/input/?i=3%2F14%2F15+%2B+pi+hours+%2Bpi+days) (3/17/15 @ 6:23:23) EDT
 
-Links
-http://www.instructables.com/contest/piedaycontest/
-http://www.raspberrypi.org/dots-board-giveaway/
-http://www.raspberrypi.org/pi-day-is-around-the-corner/
-http://www.raspberrypi.org/jam/
-http://www.raspberrypi.org/jam/how/
-http://www.raspberrypi.org/jam/add/
+## where?
+* always virtually over [chat](http://chat.media.mit.edu/?channels=treehouse,pirate.sh/ip)
+* 3/14/15
+ * ~ 2pi - pi^2 [Artisian's Asylum](http://artisansasylum.com/)
+ * 11:00 - ? [MediaLab]()
+ * ? - ? [Cambridge Innovation Center]()
+* 3/15/15
+* 3/16/15
+* 3/17/15
+ -> generally this jam will develop over time ;)
 
-http://pirate.sh/ip pirateship
+## Goal
+#FIXME picture of raspberry pi in piratebox mode
 
+## interesting Links
+* http://www.raspberrypi.org/pi-day-is-around-the-corner/
+* http://www.raspberrypi.org/jam/
+* http://www.raspberrypi.org/jam/how/
+* http://www.raspberrypi.org/jam/add/
 
-virtually over [chat](http://chat.media.mit.edu/?channels=treehouse,pirateship)
-3/14/15
-starttime http://www.wolframalpha.com/input/?i=pi+hours
-duration http://www.wolframalpha.com/input/?i=pi+days
-endtime http://www.wolframalpha.com/input/?i=pi+days+%2B+pi+hours
+* http://www.raspberrypi.org/dots-board-giveaway/
+
+* http://www.instructables.com/contest/piedaycontest/
