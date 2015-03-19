@@ -8,12 +8,19 @@
 ## where?
 * always virtually over [chat](http://chat.media.mit.edu/?channels=treehouse,pirate.sh/ip)
 * 3/14/15
- * ~ 2pi - pi^2 [Artisian's Asylum](http://artisansasylum.com/)
- * 11:00 - ? [MediaLab](http://www.media.mit.edu/)
- * ? - ? [Cambridge Innovation Center](http://cic.us/)
+ * ~ 2pi - pi^2 @ [Artisian's Asylum](http://artisansasylum.com/)
+  0 att: JerryTheRobot, dogi and nemo ;)
+  1 hacking on pirate.sh/ip script
+ * 12:34 - ? @ [MediaLab](http://www.media.mit.edu/)
+ * ? - 22:22 @ [Cambridge Innovation Center](http://cic.us/)
+ * secret - secret @ PearlStreetSociety in [Shackleton Expedition Mode](http://en.wikipedia.org/wiki/Ernest_Shackleton) 
 * 3/15/15
+ *
 * 3/16/15
+ *
 * 3/17/15
+ *
+ * 
  -> generally this jam will develop over time ;)
 
 ## Goal
